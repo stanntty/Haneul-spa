@@ -4,6 +4,10 @@
    box-sizing: border-box;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 .navbar{
     background-color:  #A3B18A;
 }
@@ -11,4 +15,127 @@
     background-color:  #A3B18A;
     border: none;
     outline: none;
+}
+
+/* FAQ SECTION */
+
+.spa-faq {
+    background: #f8f5f0;
+    padding: 100px 0;
+}
+
+.faq-intro {
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.faq-label {
+    display: inline-block;
+    color: #a47b58;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.faq-intro h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: 400;
+    color: #302b25;
+    margin-bottom: 15px;
+}
+
+.faq-intro p {
+    color: #817970;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ACCORDION */
+
+.spa-accordion {
+    max-width: 850px;
+    margin: auto;
+}
+
+.spa-accordion .accordion-item {
+    background: #fff;
+    border: 1px solid #eee7df;
+    margin-bottom: 14px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.spa-accordion .accordion-button {
+    background: #fff;
+    color: #39332d;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 23px 25px;
+    box-shadow: none;
+    line-height: 1.5;
+}
+
+.spa-accordion .accordion-button:not(.collapsed) {
+    background: #eee5da;
+    color: #76563e;
+}
+
+.spa-accordion .accordion-button::after {
+    background-size: 15px;
+}
+
+.spa-accordion .accordion-body {
+    background: #fff;
+    color: #77716a;
+    font-size: 14px;
+    line-height: 1.9;
+    padding: 20px 25px 25px;
+}
+
+/* CONTACT LINK */
+
+.faq-contact {
+    margin-top: 45px;
+}
+
+.faq-contact p {
+    color: #817970;
+    margin-bottom: 8px;
+}
+
+.faq-link {
+    color: #a47b58;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.faq-link:hover {
+    color: #60442f;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .spa-faq {
+        padding: 65px 0;
+    }
+
+    .faq-intro h2 {
+        font-size: 32px;
+    }
+
+    .spa-accordion .accordion-button {
+        padding: 19px 16px;
+        font-size: 14px;
+    }
+
+    .spa-accordion .accordion-body {
+        padding: 17px 16px;
+        font-size: 13px;
+    }
+
 }

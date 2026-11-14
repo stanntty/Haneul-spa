@@ -1,0 +1,14 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+.navbar{
+    background-color:  #A3B18A;
+}
+.hero-btn{
+    background-color:  #A3B18A;
+    border: none;
+    outline: none;
+}

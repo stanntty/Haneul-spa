@@ -1,0 +1,857 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haneul Spa | Products</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand text-light" href="index.html">HaneulSpa</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" aria-controls="navbarNav"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item active">
+                        <a class="nav-link text-light" href="products.html">Products</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="services.html">Services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="testimonials.html">Testimonials</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="products-hero d-flex align-items-center text-white">
+
+        <div class="container py-5">
+
+            <div class="col-lg-7" data-aos="fade-up">
+
+                <span class="text-uppercase small fw-semibold" style="letter-spacing: 4px;">
+                    The Haneul Collection
+                </span>
+
+                <h1 class="display-2 fw-normal mt-3">
+                    Care that feels like a moment of peace.
+                </h1>
+
+                <p class="lead text-light mt-4">
+                    Discover thoughtfully selected skincare and wellness essentials
+                    designed to bring a little more calm into your everyday routine.
+                </p>
+
+                <a href="#product-list" class="btn btn-light rounded-0 px-4 py-3 mt-3">
+                    Explore Our Products
+                    <i class="bi bi-arrow-down ms-2"></i>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- INTRO -->
+    <section class="py-5">
+
+        <div class="container py-lg-5">
+
+            <div class="row align-items-center gy-4">
+
+                <div class="col-lg-6" data-aos="fade-right">
+
+                    <span class="text-uppercase small fw-semibold text-secondary"
+                        style="letter-spacing: 3px;">
+                        Our Collection
+                    </span>
+
+                    <h2 class="display-5 fw-normal mt-3">
+                        Simple rituals.<br>Thoughtful care.
+                    </h2>
+
+                </div>
+
+                <div class="col-lg-6" data-aos="fade-left">
+
+                    <p class="text-secondary lh-lg">
+                        At Haneul Spa, we believe self-care should feel effortless.
+                        Explore our collection of skincare, body care and relaxation
+                        essentials carefully selected to complement your wellness journey.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CATEGORIES -->
+    <section class="pb-4">
+
+        <div class="container">
+
+            <div class="d-flex justify-content-center flex-wrap gap-4 border-bottom pb-3">
+
+                <button class="btn p-0 text-dark fw-semibold category-filter"
+                    data-category="all">
+                    All Products
+                </button>
+
+                <button class="btn p-0 text-secondary category-filter"
+                    data-category="skincare">
+                    Skincare
+                </button>
+
+                <button class="btn p-0 text-secondary category-filter"
+                    data-category="bodycare">
+                    Body Care
+                </button>
+
+                <button class="btn p-0 text-secondary category-filter"
+                    data-category="wellness">
+                    Wellness
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PRODUCT SECTION -->
+    <section class="py-5" id="product-list">
+
+        <div class="container py-lg-4">
+
+            <!-- PRODUCT HEADING -->
+            <div class="text-center mb-5" data-aos="fade-up">
+
+                <span class="text-uppercase small fw-semibold text-secondary"
+                    style="letter-spacing: 3px;">
+                    Shop Haneul
+                </span>
+
+                <h2 class="display-5 fw-normal mt-3">
+                    Our favourites
+                </h2>
+
+                <p class="text-secondary">
+                    Little essentials for your everyday care.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH BAR -->
+            <div class="row justify-content-center mb-5">
+
+                <div class="col-lg-6 col-md-8">
+
+                    <div class="input-group input-group-lg shadow-sm">
+
+                        <span class="input-group-text bg-white border-end-0">
+                            <i class="bi bi-search text-secondary"></i>
+                        </span>
+
+                        <input type="search"
+                            id="productSearch"
+                            class="form-control border-start-0 ps-0"
+                            placeholder="Search products..."
+                            aria-label="Search products">
+
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+            <div class="row g-4">
+
+
+                <!-- PRODUCT 1 -->
+                <div class="col-md-6 col-lg-4 product-item skincare" data-aos="fade-up">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img position-relative">
+
+                            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Facial skincare serum">
+
+                            <span class="badge bg-dark position-absolute top-0 start-0 m-3">
+                                Bestseller
+                            </span>
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Skincare</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Hydrating Facial Serum
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                A lightweight skincare essential for a simple,
+                                refreshing daily routine.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦18,500</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+                <div class="col-md-6 col-lg-4 product-item bodycare" data-aos="fade-up" data-aos-delay="100">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img">
+
+                            <img src="https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Body care cream">
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Body Care</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Silky Body Cream
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                A creamy body care essential that makes your
+                                everyday routine feel special.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦22,000</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+                <div class="col-md-6 col-lg-4 product-item skincare" data-aos="fade-up" data-aos-delay="200">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img">
+
+                            <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Facial moisturizer">
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Skincare</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Daily Moisturizer
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                A simple moisturizing essential for your
+                                morning and evening skincare routine.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦16,000</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+                <div class="col-md-6 col-lg-4 product-item wellness" data-aos="fade-up">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img position-relative">
+
+                            <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Essential oil">
+
+                            <span class="badge bg-dark position-absolute top-0 start-0 m-3">
+                                Relaxation
+                            </span>
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Wellness</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Aromatic Essential Oil
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                An aromatic addition to your relaxation
+                                and wellness rituals.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦14,500</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 5 -->
+                <div class="col-md-6 col-lg-4 product-item skincare" data-aos="fade-up" data-aos-delay="100">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img">
+
+                            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Facial mask">
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Skincare</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Gentle Facial Mask
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                Make room for a little extra care
+                                with a refreshing facial mask.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦12,500</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 6 -->
+                <div class="col-md-6 col-lg-4 product-item wellness" data-aos="fade-up" data-aos-delay="200">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img">
+
+                            <img src="https://i.pinimg.com/736x/6c/d0/9a/6cd09ad101c2b819e1412011ff66e8d0.jpg"
+                                class="card-img-top product-img" alt="Spa relaxation products">
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Wellness</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Relaxation Essentials
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                Thoughtful essentials to help create
+                                a peaceful atmosphere at home.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦20,000</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 7 -->
+                <div class="col-md-6 col-lg-4 product-item skincare" data-aos="fade-up">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img">
+
+                            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Vitamin C serum">
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Skincare</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Vitamin C Brightening Serum
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                A refreshing addition to your daily skincare routine.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦19,500</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 8 -->
+                <div class="col-md-6 col-lg-4 product-item bodycare" data-aos="fade-up">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img">
+
+                            <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Body lotion">
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Body Care</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Nourishing Body Lotion
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                A lightweight lotion for everyday body care.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦17,000</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 9 -->
+                <div class="col-md-6 col-lg-4 product-item skincare" data-aos="fade-up">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img">
+
+                            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Facial cleanser">
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Skincare</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Gentle Facial Cleanser
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                A gentle cleansing essential for your daily routine.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦13,500</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 10 -->
+                <div class="col-md-6 col-lg-4 product-item wellness" data-aos="fade-up">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img">
+
+                            <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Aromatherapy oil">
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Wellness</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Aromatherapy Blend
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                An aromatic blend for peaceful moments and relaxation.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦16,500</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 11 -->
+                <div class="col-md-6 col-lg-4 product-item bodycare" data-aos="fade-up">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img">
+
+                            <img src="https://images.unsplash.com/photo-1600612253971-422e7f7faeb6?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Body scrub">
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Body Care</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Luxury Body Scrub
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                An exfoliating addition to your personal care collection.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦15,000</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- PRODUCT 12 -->
+                <div class="col-md-6 col-lg-4 product-item skincare" data-aos="fade-up">
+
+                    <div class="card border-0 shadow-sm h-100">
+
+                        <div class="product-card-img">
+
+                            <img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=800&q=80"
+                                class="card-img-top product-img" alt="Facial oil">
+
+                        </div>
+
+                        <div class="card-body p-4">
+
+                            <span class="small text-uppercase text-secondary">Skincare</span>
+
+                            <h5 class="card-title fw-normal mt-2">
+                                Nourishing Facial Oil
+                            </h5>
+
+                            <p class="card-text text-secondary small lh-lg">
+                                A luxurious facial care essential for your collection.
+                            </p>
+
+                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+
+                                <span class="fw-semibold">₦21,000</span>
+
+                                <a href="contact.html" class="text-dark text-decoration-none">
+                                    Enquire <i class="bi bi-arrow-right"></i>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- NO RESULTS MESSAGE -->
+            <p id="noResults" class="text-center text-secondary mt-4" style="display: none;">
+                No products found. Try another search.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- PROMO -->
+    <section class="py-5 text-center" style="background-color: #eae2d8;">
+
+        <div class="container py-lg-5" data-aos="fade-up">
+
+            <span class="small text-uppercase text-secondary fw-semibold"
+                style="letter-spacing: 3px;">
+                Your wellness journey
+            </span>
+
+            <h2 class="display-5 fw-normal mt-3">
+                More than products.<br>A feeling you carry.
+            </h2>
+
+            <p class="text-secondary col-lg-6 mx-auto lh-lg mt-3">
+                Discover the beauty of slowing down, taking care of yourself
+                and making every little moment count.
+            </p>
+
+            <a href="contact.html" class="btn btn-dark rounded-0 px-4 py-3 mt-3">
+                Get in Touch <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer-section text-light pt-5 pb-4"
+        data-aos="fade-up" style="background-color: #0d1b2a;">
+
+        <div class="container py-4">
+
+            <div class="row g-5">
+
+                <!-- ABOUT -->
+                <div class="col-lg-4 col-md-6 col-12">
+
+                    <h3 class="h5 text-uppercase fw-semibold mb-4 pb-2 border-bottom border-secondary border-opacity-25"
+                        style="letter-spacing: 2px;">
+                        About Us
+                    </h3>
+
+                    <p class="text-white-50 lh-lg mb-0" style="font-size: 0.95rem;">
+                        We believe in true skincare—understanding that you and your skin
+                        are entirely individual. We offer an extensive range of tailored
+                        skincare, hair, and body therapies with an unwavering emphasis
+                        on natural beauty, health, and deep well-being.
+                    </p>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+                <div class="col-lg-4 col-md-6 col-12">
+
+                    <h3 class="h5 text-uppercase fw-semibold mb-4 pb-2 border-bottom border-secondary border-opacity-25"
+                        style="letter-spacing: 2px;">
+                        Quick Links
+                    </h3>
+
+                    <ul class="navbar-nav list-unstyled d-flex flex-column gap-2">
+
+                        <li><a href="index.html" class="nav-link text-white-50 p-0">Home</a></li>
+
+                        <li><a href="about.html" class="nav-link text-white-50 p-0">About</a></li>
+
+                        <li><a href="products.html" class="nav-link text-white-50 p-0">Products</a></li>
+
+                        <li><a href="services.html" class="nav-link text-white-50 p-0">Services</a></li>
+
+                        <li><a href="testimonials.html" class="nav-link text-white-50 p-0">Testimonials</a></li>
+
+                        <li><a href="contact.html" class="nav-link text-white-50 p-0">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- CONTACT -->
+                <div class="col-lg-4 col-md-12 col-12">
+
+                    <h3 class="h5 text-uppercase fw-semibold mb-4 pb-2 border-bottom border-secondary border-opacity-25"
+                        style="letter-spacing: 2px;">
+                        Contact Us
+                    </h3>
+
+                    <p class="mb-2 text-white-50 d-flex align-items-center gap-2">
+
+                        <i class="bi bi-telephone-fill text-success"></i>
+
+                        <a href="tel:+2347042495862"
+                            class="text-white-50 text-decoration-none">
+                            +82 704 249 5862
+                        </a>
+
+                    </p>
+
+                    <p class="mt-3 mb-1 text-uppercase text-muted small"
+                        style="letter-spacing: 1px;">
+                        Visit Us:
+                    </p>
+
+                    <p class="text-white-50 lh-base mb-0 d-flex align-items-start gap-2">
+
+                        <i class="bi bi-geo-alt-fill text-success mt-1"></i>
+
+                        <span>8, Seoul Street, Seoul, South Korea.</span>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- COPYRIGHT -->
+            <div class="row mt-5 pt-4 border-top border-secondary border-opacity-25 text-center text-md-start align-items-center">
+
+                <div class="col-md-6 text-white-50 small">
+                    &copy; 2026 Haneul Spa. All rights reserved.
+                </div>
+
+                <div class="col-md-6 text-md-end mt-3 mt-md-0">
+
+                    <div class="d-inline-flex gap-3">
+
+                        <a href="#" class="text-white-50 text-decoration-none fs-5">
+                            <i class="bi bi-tiktok"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+
+    <!-- CUSTOM JS -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

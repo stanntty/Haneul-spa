@@ -161,3 +161,29 @@ html{
     z-index: 2;
 }
 
+/* PRODUCTS STYLES */
+.products-hero {
+            min-height: 550px;
+            background: linear-gradient(rgba(25, 20, 15, .45), rgba(25, 20, 15, .45)),
+            url("https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1800&q=80");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .product-img {
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .product-card-img {
+            overflow: hidden;
+        }
+
+        .product-card-img img {
+            transition: transform .5s ease;
+        }
+
+        .product-card-img:hover img {
+            transform: scale(1.05);
+        }
+

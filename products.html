@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -23,7 +22,7 @@
 <body class="bg-light">
 
     <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg">
+    <nav class="navbar navbar-expand-lg sticky-top">
         <div class="container">
 
             <a class="navbar-brand text-light" href="index.html">HaneulSpa</a>
@@ -46,8 +45,8 @@
                         <a class="nav-link text-light" href="about.html">About</a>
                     </li>
 
-                    <li class="nav-item active">
-                        <a class="nav-link active text-light" href="products.html">Products</a>
+                    <li class="nav-item">
+                        <a class="nav-link active text-light" aria-current="page" href="products.html">Products</a>
                     </li>
 
                     <li class="nav-item">
@@ -138,24 +137,24 @@
 
         <div class="container">
 
-            <div class="d-flex justify-content-center flex-wrap gap-4 border-bottom pb-3">
+            <div class="d-flex justify-content-center flex-wrap gap-4 pb-3">
 
-                <button class="btn p-0 text-dark fw-semibold category-filter"
+                <button type="button" class="btn p-0 text-dark fw-semibold category-filter"
                     data-category="all">
                     All Products
                 </button>
 
-                <button class="btn p-0 text-secondary category-filter"
+                <button type="button" class="btn p-0 text-secondary category-filter"
                     data-category="skincare">
                     Skincare
                 </button>
 
-                <button class="btn p-0 text-secondary category-filter"
+                <button type="button" class="btn p-0 text-secondary category-filter"
                     data-category="bodycare">
                     Body Care
                 </button>
 
-                <button class="btn p-0 text-secondary category-filter"
+                <button type="button" class="btn p-0 text-secondary category-filter"
                     data-category="wellness">
                     Wellness
                 </button>
@@ -223,7 +222,7 @@
                         <div class="product-card-img position-relative">
 
                             <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Facial skincare serum">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Facial skincare serum">
 
                             <span class="badge bg-dark position-absolute top-0 start-0 m-3">
                                 Bestseller
@@ -231,7 +230,7 @@
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Skincare</span>
 
@@ -244,7 +243,7 @@
                                 refreshing daily routine.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦18,500</span>
 
@@ -266,11 +265,11 @@
                         <div class="product-card-img">
 
                             <img src="https://images.unsplash.com/photo-1601612628452-9e99ced43524?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Body care cream">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Body care cream">
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Body Care</span>
 
@@ -283,7 +282,7 @@
                                 everyday routine feel special.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦22,000</span>
 
@@ -305,11 +304,11 @@
                         <div class="product-card-img">
 
                             <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Facial moisturizer">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Facial moisturizer">
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Skincare</span>
 
@@ -322,7 +321,7 @@
                                 morning and evening skincare routine.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦16,000</span>
 
@@ -344,7 +343,7 @@
                         <div class="product-card-img position-relative">
 
                             <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Essential oil">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Essential oil">
 
                             <span class="badge bg-dark position-absolute top-0 start-0 m-3">
                                 Relaxation
@@ -352,7 +351,7 @@
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Wellness</span>
 
@@ -365,7 +364,7 @@
                                 and wellness rituals.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦14,500</span>
 
@@ -387,11 +386,11 @@
                         <div class="product-card-img">
 
                             <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Facial mask">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Facial mask">
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Skincare</span>
 
@@ -404,7 +403,7 @@
                                 with a refreshing facial mask.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦12,500</span>
 
@@ -426,11 +425,11 @@
                         <div class="product-card-img">
 
                             <img src="https://i.pinimg.com/736x/6c/d0/9a/6cd09ad101c2b819e1412011ff66e8d0.jpg"
-                                class="card-img-top product-img" alt="Spa relaxation products">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Spa relaxation products">
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Wellness</span>
 
@@ -443,7 +442,7 @@
                                 a peaceful atmosphere at home.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦20,000</span>
 
@@ -465,11 +464,11 @@
                         <div class="product-card-img">
 
                             <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Vitamin C serum">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Vitamin C serum">
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Skincare</span>
 
@@ -481,7 +480,7 @@
                                 A refreshing addition to your daily skincare routine.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦19,500</span>
 
@@ -503,11 +502,11 @@
                         <div class="product-card-img">
 
                             <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Body lotion">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Body lotion">
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Body Care</span>
 
@@ -519,7 +518,7 @@
                                 A lightweight lotion for everyday body care.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦17,000</span>
 
@@ -541,11 +540,11 @@
                         <div class="product-card-img">
 
                             <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Facial cleanser">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Facial cleanser">
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Skincare</span>
 
@@ -557,7 +556,7 @@
                                 A gentle cleansing essential for your daily routine.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦13,500</span>
 
@@ -579,11 +578,11 @@
                         <div class="product-card-img">
 
                             <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Aromatherapy oil">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Aromatherapy oil">
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Wellness</span>
 
@@ -595,7 +594,7 @@
                                 An aromatic blend for peaceful moments and relaxation.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦16,500</span>
 
@@ -617,11 +616,11 @@
                         <div class="product-card-img">
 
                             <img src="https://images.unsplash.com/photo-1600612253971-422e7f7faeb6?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Body scrub">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Body scrub">
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Body Care</span>
 
@@ -633,7 +632,7 @@
                                 An exfoliating addition to your personal care collection.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦15,000</span>
 
@@ -655,11 +654,11 @@
                         <div class="product-card-img">
 
                             <img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=800&q=80"
-                                class="card-img-top product-img" alt="Facial oil">
+                                class="card-img-top product-img object-fit-cover" style="height: 220px;" alt="Facial oil">
 
                         </div>
 
-                        <div class="card-body p-4">
+                        <div class="card-body p-4 d-flex flex-column">
 
                             <span class="small text-uppercase text-secondary">Skincare</span>
 
@@ -671,7 +670,7 @@
                                 A luxurious facial care essential for your collection.
                             </p>
 
-                            <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-4">
+                            <div class="d-flex justify-content-between align-items-center pt-3 mt-auto">
 
                                 <span class="fw-semibold">₦21,000</span>
 
@@ -758,17 +757,17 @@
 
                     <ul class="navbar-nav list-unstyled d-flex flex-column gap-2">
 
-                        <li><a href="index.html" class="nav-link text-white-50 p-0">Home</a></li>
+                        <li class="nav-item"><a href="index.html" class="nav-link text-white-50 p-0">Home</a></li>
 
-                        <li><a href="about.html" class="nav-link text-white-50 p-0">About</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link text-white-50 p-0">About</a></li>
 
-                        <li><a href="products.html" class="nav-link text-white-50 p-0">Products</a></li>
+                        <li class="nav-item"><a href="products.html" class="nav-link text-white-50 p-0">Products</a></li>
 
-                        <li><a href="services.html" class="nav-link text-white-50 p-0">Services</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link text-white-50 p-0">Services</a></li>
 
-                        <li><a href="testimonials.html" class="nav-link text-white-50 p-0">Testimonials</a></li>
+                        <li class="nav-item"><a href="testimonials.html" class="nav-link text-white-50 p-0">Testimonials</a></li>
 
-                        <li><a href="contact.html" class="nav-link text-white-50 p-0">Contact</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link text-white-50 p-0">Contact</a></li>
 
                     </ul>
 
@@ -787,7 +786,7 @@
 
                         <i class="bi bi-telephone-fill text-success"></i>
 
-                        <a href="tel:+2347042495862"
+                        <a href="tel:+827042495862"
                             class="text-white-50 text-decoration-none">
                             +82 704 249 5862
                         </a>
@@ -823,7 +822,7 @@
 
                     <div class="d-inline-flex gap-3">
 
-                        <a href="#" class="text-white-50 text-decoration-none fs-5">
+                        <a href="#" aria-label="TikTok" class="text-white-50 text-decoration-none fs-5">
                             <i class="bi bi-tiktok"></i>
                         </a>
 
